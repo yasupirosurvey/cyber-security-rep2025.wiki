@@ -11,7 +11,7 @@ https://www.trendmicro.com/ja_jp/jp-security/25/j/securitytrend-20251010-01.html
 * Ransomhub<br>
 https://www.trendmicro.com/ja_jp/jp-security/24/l/expertview-20241226-01.html<br>
 ### 企業がハッキングされる可能性が高い手段
-* 1.Social engineering<br>
+1. Social engineering<br>
 * ユーザーを騙し、悪意のあるリンクをクリックさせたり、パスワードを共有させたり、マルウェアをダウンロードさせたりします。
 
 
